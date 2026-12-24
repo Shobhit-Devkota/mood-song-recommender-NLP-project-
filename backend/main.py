@@ -16,7 +16,7 @@ from pydantic import BaseModel, Field
 
 from backend import recommender
 
-app = FastAPI(title="Mood Song Recommender")
+app = FastAPI(title="Mood Song_Recommender")
 
 # CORS lets a browser page from another address call this API
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
