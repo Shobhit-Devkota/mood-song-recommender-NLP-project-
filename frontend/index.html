@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mood Song Recommender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>How are you feeling?</h1>
+    <p class="sub">Tell me in your own words, pick your singers, and get songs for your mood.</p>
+
+    <label for="text">Your mood</label>
+    <textarea id="text" rows="3" placeholder="e.g. I miss my old friends and it is raining outside"></textarea>
+
+    <label>Choose singers</label>
+    <div id="singers" class="chips">Loading singers...</div>
+
+    <label for="mood">Or choose the mood yourself (optional)</label>
+    <select id="mood">
+      <option value="">Let the model decide</option>
+      <option value="happy">happy</option>
+      <option value="sad">sad</option>
+      <option value="romantic">romantic</option>
+      <option value="angry">angry</option>
+    </select>
+
+    <button id="go">Recommend songs</button>
+    <p id="error" class="error"></p>
+
+    <section id="result" hidden>
+      <h2>Detected mood: <span id="mood-name"></span> <small id="mood-conf"></small></h2>
+      <p id="warning" class="warning" hidden>I am not very sure about your mood. Try writing a bit more, or choose a mood above.</p>
+      <ol id="songs"></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

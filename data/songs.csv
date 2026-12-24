@@ -1,0 +1,96 @@
+song_id,title,singer,language,mood,mood2,keywords
+S001,Tum Hi Ho,Arijit Singh,Hindi,romantic,sad,deep love devotion slow piano emotional togetherness
+S002,Channa Mereya,Arijit Singh,Hindi,sad,,heartbreak letting go farewell painful longing emotional
+S003,Kesariya,Arijit Singh,Hindi,romantic,happy,warm love dreamy gentle devotion soft
+S004,Apna Bana Le,Arijit Singh,Hindi,romantic,happy,tender wanting to be loved soft gentle sweet
+S005,Agar Tum Saath Ho,Arijit Singh,Hindi,sad,romantic,painful love separation slow deep longing
+S006,Phir Le Aya Dil,Arijit Singh,Hindi,sad,,heartbreak slow regret missing someone melancholy
+S007,Raabta,Arijit Singh,Hindi,romantic,happy,connection soft gentle love melody
+S008,Muskurane Ki Wajah,Arijit Singh,Hindi,romantic,happy,warm hopeful smile caring love comfort
+S009,Hamari Adhuri Kahani,Arijit Singh,Hindi,sad,,unfinished love longing painful slow sorrow
+S010,Gerua,Arijit Singh,Hindi,romantic,happy,love colourful dreamy lively romance
+S011,Ae Dil Hai Mushkil,Arijit Singh,Hindi,sad,romantic,one sided love pain unrequited emotional
+S012,Tera Yaar Hoon Main,Arijit Singh,Hindi,happy,romantic,friendship loyalty warm supportive comfort
+S013,Tera Hone Laga Hoon,Atif Aslam,Hindi,romantic,happy,falling in love sweet joyful new love
+S014,Jeena Jeena,Atif Aslam,Hindi,romantic,happy,soft longing love slow melody gentle
+S015,Pehli Nazar Mein,Atif Aslam,Hindi,romantic,happy,first sight love gentle sweet soft
+S016,Dil Diyan Gallan,Atif Aslam,Hindi,romantic,happy,love talk sweet cheerful warm
+S017,Tu Jaane Na,Atif Aslam,Hindi,sad,romantic,unspoken love longing slow emotional
+S018,Woh Lamhe,Atif Aslam,Hindi,sad,,memories moments missing painful slow
+S019,Aadat,Atif Aslam,Hindi,sad,angry,addiction to someone longing rock ballad pain
+S020,Be Intehaan,Atif Aslam,Hindi,romantic,happy,endless love passion strong romance
+S021,Piya O Re Piya,Atif Aslam,Hindi,romantic,happy,sweet romance lively melody love
+S022,Tajdar-e-Haram,Atif Aslam,Urdu,happy,,devotional spiritual peaceful qawwali faith
+S023,Kuch Is Tarah,Atif Aslam,Hindi,sad,romantic,longing parting soft sorrow emotional
+S024,Sun Raha Hai Na Tu,Shreya Ghoshal,Hindi,romantic,sad,love longing slow emotional melody
+S025,Teri Ore,Shreya Ghoshal,Hindi,romantic,happy,sweet love light cheerful duet
+S026,Deewani Mastani,Shreya Ghoshal,Hindi,happy,romantic,royal grand dance passion rhythm
+S027,Ghoomar,Shreya Ghoshal,Hindi,happy,,folk dance festive rhythmic celebration
+S028,Chikni Chameli,Shreya Ghoshal,Hindi,happy,,dance party fun catchy beat
+S029,Agar Tum Mil Jao,Shreya Ghoshal,Hindi,sad,romantic,longing wanting to meet slow emotional love
+S030,Barso Re,Shreya Ghoshal,Hindi,happy,,rain joyful dance playful monsoon
+S031,Nagada Sang Dhol,Shreya Ghoshal,Hindi,happy,,garba dance festive drums celebration
+S032,Dola Re Dola,Shreya Ghoshal,Hindi,happy,,dance classical festive rhythm joy
+S033,Piyu Bole,Shreya Ghoshal,Hindi,romantic,happy,soft love gentle melody sweet
+S034,Bairi Piya,Shreya Ghoshal,Hindi,sad,romantic,longing separation soft classical pain
+S035,Love Story,Taylor Swift,English,romantic,happy,fairy tale young love hopeful sweet story
+S036,You Belong with Me,Taylor Swift,English,romantic,happy,crush hopeful teenage love catchy
+S037,Blank Space,Taylor Swift,English,happy,,playful sarcastic catchy pop bold
+S038,Shake It Off,Taylor Swift,English,happy,,carefree fun dance shrug off haters upbeat
+S039,Style,Taylor Swift,English,romantic,happy,cool smooth dreamy retro love
+S040,All Too Well,Taylor Swift,English,sad,,heartbreak memories painful nostalgic long story
+S041,Cardigan,Taylor Swift,English,sad,romantic,nostalgic soft wistful lost love gentle
+S042,Lover,Taylor Swift,English,romantic,happy,warm slow dance devotion tender
+S043,Anti-Hero,Taylor Swift,English,sad,happy,self doubt anxious honest catchy
+S044,Willow,Taylor Swift,English,romantic,,mysterious soft devotion gentle folk
+S045,Cruel Summer,Taylor Swift,English,happy,romantic,summer tension thrill catchy anthem
+S046,Teardrops on My Guitar,Taylor Swift,English,sad,,one sided love crush hurt acoustic
+S047,Blinding Lights,The Weeknd,English,happy,,night drive fast synth retro anthem
+S048,Starboy,The Weeknd,English,angry,,swagger fame dark beat confident
+S049,Save Your Tears,The Weeknd,English,sad,happy,regret synth pop bittersweet catchy
+S050,Can't Feel My Face,The Weeknd,English,happy,,groovy dance funky upbeat addictive
+S051,Die for You,The Weeknd,English,romantic,sad,devotion intense love slow smooth
+S052,Earned It,The Weeknd,English,romantic,happy,smooth slow sensual strings
+S053,I Feel It Coming,The Weeknd,English,romantic,happy,smooth soft groove gentle love
+S054,After Hours,The Weeknd,English,sad,,dark regret lonely long moody
+S055,Call Out My Name,The Weeknd,English,sad,,heartbreak slow pain moody
+S056,Take My Breath,The Weeknd,English,angry,romantic,pulsing dance night passion fast
+S057,Out of Time,The Weeknd,English,romantic,,soft retro yearning smooth
+S058,Shape of You,Ed Sheeran,English,happy,,catchy dance attraction upbeat fun
+S059,Perfect,Ed Sheeran,English,romantic,happy,slow dance wedding devotion tender
+S060,Photograph,Ed Sheeran,English,sad,romantic,distance memories missing someone soft
+S061,Thinking Out Loud,Ed Sheeran,English,romantic,happy,growing old together soulful slow
+S062,Castle on the Hill,Ed Sheeran,English,happy,,hometown nostalgia youth friends upbeat
+S063,Bad Habits,Ed Sheeran,English,angry,,night party dark dance beat
+S064,Happier,Ed Sheeran,English,sad,,bittersweet letting go moving on slow
+S065,Shivers,Ed Sheeran,English,happy,romantic,passion dance catchy attraction
+S066,Lego House,Ed Sheeran,English,romantic,,soft hopeful acoustic gentle
+S067,The A Team,Ed Sheeran,English,sad,,struggle hardship soft acoustic pain
+S068,Supermarket Flowers,Ed Sheeran,English,sad,,grief loss family tribute tearful
+S069,Sing,Ed Sheeran,English,happy,,funky dance groove upbeat fun
+S070,Mountain High,Bipul Chettri,Nepali,angry,,heavy rock headbanging loud powerful
+S071,Deurali,Bipul Chettri,Nepali,happy,,guitar fresh start peaceful away from chaos
+S072,Junkeri,Bipul Chettri,Nepali,happy,,fireflies wonder dreamy uncertain soft
+S073,Ashish,Bipul Chettri,Nepali,happy,romantic,blessing daughter personal warm emotional
+S074,Syndicate,Bipul Chettri,Nepali,happy,,funky rhythm quirky groovy
+S075,Asar,Bipul Chettri,Nepali,happy,,monsoon rain tin roof peaceful soft
+S076,Katai Uslai,Bipul Chettri,Nepali,sad,,closure forgiveness regret wishing to go back
+S077,Ram Saili,Bipul Chettri,Nepali,happy,,soft soothing gentle folk
+S078,Gahiro Gahiro,Bipul Chettri,Nepali,sad,,soulful cello flute deep slow
+S079,Sasto Mutu,Sajjan Raj Vaidya,Nepali,romantic,sad,love feels expensive cheap heart emotional
+S080,Mayaloo,Sajjan Raj Vaidya,Nepali,romantic,,affection love soft tender
+S081,Mellow,Sajjan Raj Vaidya,Nepali,romantic,,soft smooth relaxed gentle
+S082,Somebody Else,Sajjan Raj Vaidya,Nepali,sad,romantic,someone else lost love longing
+S083,Bidai,Sajjan Raj Vaidya,Nepali,sad,,farewell goodbye parting emotional
+S084,Behuli,Sajjan Raj Vaidya,Nepali,romantic,happy,bride wedding love celebration sweet
+S085,Suna Kaanchi,Sajjan Raj Vaidya,Nepali,romantic,,affectionate love sweet tender
+S086,Chitthi Bhitra,Sajjan Raj Vaidya,Nepali,romantic,sad,letter longing love words emotional
+S087,Swargaki Rani,Narayan Gopal,Nepali,romantic,happy,queen of heaven beauty classic gentle
+S088,Aankhako Bhakha Aankhaile,Narayan Gopal,Nepali,romantic,happy,eyes speak silent love classic soft
+S089,Madhumasma Yo Dil,Narayan Gopal,Nepali,romantic,happy,spring heart blossom classic joyful
+S090,Bichhodko Pida,Narayan Gopal,Nepali,sad,,pain of separation parting classic sorrow
+S091,Birsera Pheri Malai Nahera,Narayan Gopal,Nepali,sad,,forget me do not look back hurt classic
+S092,Chinari Hamro Dherai Purano,Narayan Gopal,Nepali,romantic,,old acquaintance nostalgic classic gentle
+S093,Timro Jasto Mutu Mero Pani,Narayan Gopal,Nepali,romantic,,heart like yours love classic sweet
+S094,Jaga Jaga Chamka He Naujawan Ho,Narayan Gopal,Nepali,happy,,wake up shine youth inspiring march
+S095,Ae Kanchha Thattaima Yo Bainsh Janalagyo,Narayan Gopal,Nepali,happy,,playful teasing youth folk fun
